@@ -1,0 +1,271 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&display=swap");
+
+:root {
+    --font: "Poppins", sans-serif;
+    --color-bg: #000000;
+    --color-white: #ffffff;
+    --color-muted: #cccccc;
+    --color-primary: #007bff;
+    --color-primary-dark: #0056b3;
+    --color-card: #1e1e1e;
+    --radius: 12px;
+    --shadow-light: 0 4px 15px rgba(255, 255, 255, 0.05);
+    --shadow-dark: 0 4px 20px rgba(0, 0, 0, 0.3);
+    --transition: all 0.3s ease-out;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font);
+}
+
+body {
+    overflow-x: hidden;
+    background-color: var(--color-bg);
+    color: var(--color-white);
+    line-height: 1.5;
+}
+
+.navbar {
+    position: fixed;
+    z-index: 5;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: var(--transition);
+}
+
+.navbar.sticky {
+    background-color: rgba(23, 23, 23, 0.95);
+    padding: 15px 20px;
+    backdrop-filter: blur(6px);
+    box-shadow: var(--shadow-dark);
+}
+
+.navbar .login button {
+    margin: 0 10px;
+    font-size: 15px;
+    color: var(--color-white);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.login button a {
+    color: var(--color-white);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.login button a:hover {
+    color: var(--color-primary);
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 5rem;
+    left: 0;
+    min-height: 100vh;
+    width: 50px;
+    background-color: var(--color-white);
+    box-shadow: var(--shadow-dark);
+    border-radius: 20px;
+    transition: var(--transition);
+}
+
+.sidebar .sidemenu {
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar .sidemenu img {
+    margin-top: 50px;
+    height: 30px;
+    width: 30px;
+    background: var(--color-bg);
+    border-radius: 5px;
+}
+
+#rules {
+    width: 100%;
+    min-height: 100vh;
+    padding: 10rem 2rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#rules h1 {
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    margin-bottom: 2rem;
+    letter-spacing: 1px;
+}
+
+.mainrules {
+    background-color: var(--color-card);
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-light);
+    max-width: 600px;
+    width: 100%;
+    transition: var(--transition);
+}
+
+.mainrules:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.08);
+}
+
+.mainrules h3 {
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    margin-bottom: 1.5rem;
+}
+
+.mainrules p {
+    color: var(--color-muted);
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    margin-bottom: 1rem;
+}
+
+/* Test Section */
+.test {
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: var(--color-white);
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-dark);
+    color: black;
+    transition: var(--transition);
+}
+
+.container:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.container h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-weight: 700;
+}
+
+.question {
+    margin-bottom: 20px;
+}
+
+.question p {
+    font-weight: bold;
+}
+
+.question input {
+    margin-right: 10px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.submit-btn:hover {
+    background: var(--color-primary-dark);
+}
+
+/* Test Result*/
+.lower-test {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.lower-test .lower-test-btn button {
+    background-color: var(--color-white);
+    border-radius: 20px;
+    font-size: clamp(0.9rem, 2vw, 1.25rem);
+    padding: 10px 30px;
+    cursor: pointer;
+    border: none;
+    transition: var(--transition);
+}
+
+.lower-test .lower-test-btn button:hover {
+    background: var(--color-muted);
+}
+
+.lower-test div button a {
+    color: var(--color-bg);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+#test-result {
+    min-height: 5rem;
+    width: 15rem;
+    border-radius: 20px;
+    background: var(--color-white);
+    box-shadow: var(--shadow-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#test-result h2 {
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+    font-weight: 800;
+    color: var(--color-bg);
+}
+
+@media (max-width: 1024px) {
+    .sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+    .submit-btn {
+        font-size: 14px;
+    }
+    #rules {
+        padding-top: 8rem;
+    }
+}

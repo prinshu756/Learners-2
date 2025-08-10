@@ -1,0 +1,88 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #91c2eb, #ff66c2);
+}
+
+.container {
+  perspective: 1000px; 
+}
+
+/* Login Card */
+.card {
+  width: 320px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  text-align: center;
+  color: #fff;
+  transition: transform 0.2s ease;
+}
+
+.card h2 {
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+/* Input Fields */
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff5e62, #ff9966);
+}
+
+/* Text Switch */
+.switch-text {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+
+.switch-text a {
+  color: #ffd6a5;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .card {
+    width: 90%;
+    padding: 1.5rem;
+  }
+}
