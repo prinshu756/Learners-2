@@ -31,13 +31,23 @@
   font-weight: 600;
   font-style: normal;
   overflow-x: hidden;
+  overflow-y:var(--pastel-gradient);
   scroll-behavior: smooth;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
 
 body {
-  overflow-x: hidden;
+  -ms-overflow-style: none;  
+  scrollbar-width: none; 
+   scroll-behavior: smooth; 
 }
+
 
 /* Navbar Styles */
 .navbar {
@@ -87,6 +97,7 @@ body {
 .parallax-bg {
   margin-top: 10rem;
 }
+
 /* Section 1 */
 .sec1 {
   min-height: 100vh;
@@ -118,7 +129,6 @@ body {
   position: relative;
   top: 0;
   left: 0;
-
   transform: none;
   margin-top: 10rem;
   padding: 0 20px;
@@ -203,36 +213,29 @@ body {
   .sec1 h3 {
     font-size: 30px;
     margin-top: 35px;
-
     text-align: center;
   }
   .sec1 .sec1-txt {
     margin-top: 7rem;
   }
-
   .sec1 .sec1-txt h1 {
     font-size: 18px;
   }
-
   .sec1 .sec1-txt h3 {
     font-size: 14px;
   }
-
   .sec1-container .sub-container h4 {
     font-size: 10px;
     font-weight: 600;
   }
-
   .sec1-container {
     gap: 10px;
     margin-top: 5vw;
   }
-
   .sec1-container .sub-container {
     height: 12rem;
     width: 12rem;
   }
-
   .gotofeature button {
     padding: 8px 16px;
     font-size: 0.9rem;
@@ -244,25 +247,22 @@ body {
     height: 10rem;
     width: 10rem;
   }
-
   .sec1-container .sub-container h4 {
     font-size: 10px;
     font-weight: 600;
   }
-
   .sec1 .sec1-txt h1 {
     font-size: 16px;
   }
-
   .sec1 .sec1-txt h3 {
     font-size: 12px;
   }
-
   .gotofeature button {
     padding: 6px 12px;
     font-size: 0.8rem;
   }
 }
+
 @media (max-width: 380px) {
   .navbar .content-logo {
     text-align: center;
@@ -271,18 +271,17 @@ body {
     color: rgb(95, 92, 92);
   }
 }
+
 @media (max-width: 375px) {
   .sec1 h1,
   .sec1 h3 {
     font-size: 30px;
     margin-top: 55px;
-
     text-align: center;
   }
   .sec1 .sec1-txt h1 {
     font-size: 10px;
   }
-
   .sec1 .sec1-txt h3 {
     font-size: 10px;
   }
@@ -370,7 +369,6 @@ body {
   .features {
     gap: 10px;
   }
-
   .features #box {
     min-height: 8rem;
     max-width: 100%;
@@ -478,17 +476,14 @@ body {
   .footer h1 {
     font-size: 2rem;
   }
-
   .zero {
     gap: 50px;
     padding: 1.5rem;
   }
-
   .zero p,
   .zero h3 {
     font-size: 0.9rem;
   }
-
   .lower h4 {
     font-size: 0.9rem;
   }
@@ -498,26 +493,22 @@ body {
   .footer h1 {
     font-size: 1.5rem;
   }
-
   .zero {
     gap: 30px;
     flex-direction: column;
     align-items: center;
     padding: 1rem;
   }
-
   .zero .first,
   .zero .second,
   .zero .third {
     max-width: 100%;
     border-bottom: 2px solid white;
   }
-
   .zero p,
   .zero h3 {
     font-size: 0.9rem;
   }
-
   .lower h4 {
     font-size: 0.9rem;
   }
@@ -527,17 +518,14 @@ body {
   .footer h1 {
     font-size: 1.2rem;
   }
-
   .zero {
     gap: 20px;
     padding: 0.5rem;
   }
-
   .zero p,
   .zero h3 {
     font-size: 0.8rem;
   }
-
   .lower h4 {
     font-size: 0.8rem;
   }

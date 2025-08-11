@@ -51,12 +51,12 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
 });
 
 /* Navbar Fade Down (no scroll jump) */
-gsap.from(".navbar", {
-  opacity: 0,
-  yPercent: -30, // % instead of px avoids pushing scrollbars
-  duration: 1,
-  ease: "power2.out",
-});
+// gsap.from(".navbar", {
+//   opacity: 0,
+//   yPercent: -30, // % instead of px avoids pushing scrollbars
+//   duration: 1,
+//   ease: "power2.out",
+// });
 
 /* Hero Text Animation */
 gsap.from(".parallax-bg h1", {

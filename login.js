@@ -1,5 +1,6 @@
 const card = document.getElementById("loginCard");
 
+
 card.addEventListener("mousemove", (e) => {
   const rect = card.getBoundingClientRect();
   const x = e.clientX - rect.left; // mouse X inside card
@@ -20,20 +21,20 @@ card.addEventListener("mouseleave", () => {
 
 document.getElementById("login-btn").addEventListener("click", (e) => {
   e.preventDefault();
-  const email = document.getElementById("email").value;
-  const password = document.getElementById("password").value;
+  const email = document.getElementById("email");
+  const password = document.getElementById("password");
 
-  if (password.trim() === "") {
+  if (password === "") {
     alert("Password cannot be empty");
     return;
   }
 
   // Check if email is empty
-  if (email.trim() === "") {
+  if (email === "") {
     alert("Email cannot be empty");
     return;
   }
-
   alert("Login successful");
-  windows.location.replace("index.html");
+  // window.location.href = "index.html";
+  window.location.replace("index.html");
 });
