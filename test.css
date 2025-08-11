@@ -46,6 +46,12 @@ body {
     box-shadow: var(--shadow-dark);
 }
 
+h1 a{
+    text-decoration: none;
+    color :#fff;
+    font-size:30px;
+    font-family: fantasy;
+}
 .navbar .login button {
     margin: 0 10px;
     font-size: 15px;
